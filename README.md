@@ -33,7 +33,7 @@ You need **Python 3.8 or newer**.
 
 ```bash
 # Recommended (works the same on Windows, macOS, Linux)
-pipx install git+https://github.com/<your-username>/RitikTheme
+pipx install git+https://github.com/ritik4407gupta/ritiktheme/
 
 # or, from a clone of this repository
 pip install .
