@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ritiktheme"
+version = "1.0.0"
+description = "RitikTheme - automatic day & night wallpaper scheduler for Windows, macOS and Linux"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "Ritik" }]
+keywords = ["wallpaper", "scheduler", "cli", "day-night", "desktop"]
+classifiers = [
+    "Environment :: Console",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: MacOS",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Desktop Environment",
+]
+dependencies = []   # standard library only - nothing else to install
+
+[project.scripts]
+ritiktheme = "ritiktheme.cli:main"
+
+[tool.setuptools]
+packages = ["ritiktheme"]
