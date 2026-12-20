@@ -86,13 +86,6 @@ Image types: PNG, JPG, BMP, GIF, TIFF (+ WebP on Linux/macOS, HEIC on macOS).
 
 **macOS note:** the first time, macOS may ask to let Terminal control "System Events". Click *Allow*.
 
-## Where things live
-
-| | Location |
-|---|---|
-| Windows | `%APPDATA%\RitikTheme` |
-| macOS | `~/Library/Application Support/RitikTheme` |
-| Linux | `~/.config/ritiktheme` |
 
 That folder holds `config.json`, your wallpaper copies, and `ritiktheme.log` (look here if something misbehaves).
 
