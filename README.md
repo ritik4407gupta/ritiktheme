@@ -87,8 +87,6 @@ Image types: PNG, JPG, BMP, GIF, TIFF (+ WebP on Linux/macOS, HEIC on macOS).
 **macOS note:** the first time, macOS may ask to let Terminal control "System Events". Click *Allow*.
 
 
-That folder holds `config.json`, your wallpaper copies, and `ritiktheme.log` (look here if something misbehaves).
-
 ## Uninstall
 
 ```bash
